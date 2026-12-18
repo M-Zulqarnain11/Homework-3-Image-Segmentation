@@ -7,8 +7,8 @@ Ground truth is used only for evaluation, never for segmentation. The optional g
 
 ## Layout
 ```
-segment.py        load data, segment, evaluate, save per-image metrics + figures
-make_report.py    builds report tables/figures/PDF from the result files
+python segment.py        load data, segment, evaluate, save per-image metrics + figures
+python make_report.py    builds report tables/figures/PDF from the result files
 results/              summary_*.csv, metrics_*.json, environment.json (validation + test)
 figures/report/       figures used in the report
 HW3_Report_VR565475.pdf
