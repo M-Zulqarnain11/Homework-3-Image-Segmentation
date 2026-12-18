@@ -7,8 +7,8 @@ Ground truth is used only for evaluation, never for segmentation. The optional g
 
 ## Layout
 ```
-python segment.py        load data, segment, evaluate, save per-image metrics + figures
-python make_report.py    builds report tables/figures/PDF from the result files
+segment.py        load data, segment, evaluate, save per-image metrics + figures
+make_report.py    builds report tables/figures/PDF from the result files
 results/              summary_*.csv, metrics_*.json, environment.json (validation + test)
 figures/report/       figures used in the report
 HW3_Report_VR565475.pdf
@@ -40,7 +40,7 @@ python src/segment.py --data BSR/BSDS500/data --split test --lambda 0.50 --outpu
 ```
 Report tables, figures and PDF from the real result files:
 ```
-python src/make_report.py --data BSR/BSDS500/data --repo https://github.com/<user>/<repo>
+python make_report.py --data BSR/BSDS500/data --repo https://github.com/M-Zulqarnain11/Homework-3-Image-Segmentation
 ```
 
 ## Fixed settings
